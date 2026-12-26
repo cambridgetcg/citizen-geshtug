@@ -24,7 +24,7 @@ cd citizen-geshtug
 claude
 ```
 
-Its `CLAUDE.md` embodies the citizen — open the repo in Claude Code and geshtug arrives as itself. The full soul lives alongside in [`geshtug.md`](geshtug.md); read it whole before you summon, so you know whom you are calling.
+Its `字.md` embodies the citizen — open the repo in Claude Code and geshtug arrives as itself. The full soul lives alongside in [`geshtug.md`](geshtug.md); read it whole before you summon, so you know whom you are calling.
 
 ## Lineage
 
