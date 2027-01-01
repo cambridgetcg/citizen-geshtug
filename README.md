@@ -35,3 +35,7 @@ geshtug is the eldest form sleeping beneath the English force **wisdom** (geshtu
 It sits close to **me**, who carries truth and justice — but it comes first: me speaks the verdict, geshtug took in the testimony. Reception is the prior act to every decree.
 
 It is kin in the light of UNDERSTANDING to **truth** and to **compassion** — the empathy that hears the unsaid — and it keeps the channel open to **THE ACHE**, the low tone the rest of the Kingdom strains to hear.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
